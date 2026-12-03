@@ -6,6 +6,10 @@ NPCs with grinders who strip your blocks (bigger crews bring riflemen). Kill 80%
 they flee ("too dangerous, we're out of here"). Killed scavengers drop backpacks with the parts
 they stole plus some random items.
 
+Video examples
+Fight them off: https://youtu.be/feVf8IAngpE
+Leave them to it: https://youtu.be/N8HY1JHIG0A
+
 ## Before you run it
 
 This is a prototype plugin, not part of the game. A plugin is code that runs inside Space
@@ -106,6 +110,7 @@ template, so to use it: build or find one, save it as a blueprint named `Aquila`
 - If you save mid-raid, the ship and crew stay in the save as ordinary hostile grids/NPCs.
 - With the plugin loaded, the game's crash reporter fires on exit because it flags Harmony. It's harmless.
 - Built against Space Engineers 2 4.0.0.3169 (Steam). A game update can break it.
+- reads numpad 1 and 3 raw, so typing numbers with it will trigger the events.
 
 ## Logs
 
